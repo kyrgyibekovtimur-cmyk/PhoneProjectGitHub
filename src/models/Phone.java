@@ -1,0 +1,63 @@
+package models;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Phone {
+    private Long id;
+    private String name;
+    private String band;
+    private List<Contact>contacts=new ArrayList<>();
+
+    public Phone() {
+    }
+
+    public Phone(Long id, String name, String band, List<Contact> contacts) {
+        this.id = id;
+        this.name = name;
+        this.band = band;
+        this.contacts = contacts;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getBand() {
+        return band;
+    }
+
+    public void setBand(String band) {
+        this.band = band;
+    }
+
+    public List<Contact> getContacts() {
+        return contacts;
+    }
+
+    public void setContacts(List<Contact> contacts) {
+        this.contacts = contacts;
+    }
+
+    @Override
+    public String toString() {
+        return "Phone{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", band='" + band + '\'' +
+                ", contacts=" + contacts +
+                '}';
+    }
+}
