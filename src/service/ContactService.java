@@ -12,7 +12,8 @@ public interface ContactService {
 
     Contact findContactByName(int phoneId, String contactName);
 
-// with stream - Contact findContactByPhoneNumber(int phoneId, String phoneNumber);
+// with stream -
+    Contact findContactByPhoneNumber(int phoneId, String phoneNumber);
 
 // with stream (телефонду phoneId мн табып, ичинен контантактарды аттарын осуу тартибинде чыгарып берсин)
 

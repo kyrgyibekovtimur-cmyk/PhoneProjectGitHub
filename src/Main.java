@@ -1,4 +1,11 @@
+import service.ContactService;
+import service.serviceImpl.ContactServiceImpl;
+
 void main() {
-    System.out.println("Hello");
+
+
+    ContactService contactService = new ContactServiceImpl();
+
+
     }
 
